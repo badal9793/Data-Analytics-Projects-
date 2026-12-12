@@ -1,0 +1,32 @@
+📌 Project Overview
+
+This project focuses on performing data analysis using MySQL as the primary data source. It demonstrates how to connect to a relational database, retrieve data using SQL queries, and work with structured datasets to extract meaningful insights.
+The objective is to understand database connectivity and use SQL-based data for analysis and reporting.
+
+🎯 Project Objectives
+
+Connect to a MySQL database as a data source.
+Retrieve data using SQL queries.
+Explore and analyze structured datasets.
+Perform data extraction and transformation.
+Understand database connectivity for analytics.
+Generate meaningful insights from database records.
+
+🛠️ Tools & Technologies
+
+MySQL
+SQL
+Database Connectivity
+Data Analysis
+Data Extraction
+
+📊 Key Analysis Areas
+
+Database Connection
+Data Retrieval Using SQL
+Data Filtering and Sorting
+SQL Joins and Queries
+
+Data Exploration
+
+Analytical Reporting
