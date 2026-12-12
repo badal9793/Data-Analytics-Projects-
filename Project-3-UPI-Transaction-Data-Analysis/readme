@@ -1,0 +1,29 @@
+📌 Project Overview
+
+This project focuses on analyzing UPI (Unified Payments Interface) transaction data to understand digital payment patterns, transaction trends, and payment behaviour.
+The objective is to explore transaction data, identify meaningful patterns, and generate insights that can help understand digital payment activities.
+
+🎯 Project Objectives
+
+Analyze UPI transaction data.
+Understand transaction volume and payment trends.
+Identify transaction patterns.
+Explore payment methods and transaction categories.
+Analyze successful and failed transactions, if available.
+Generate meaningful insights from transaction data.
+
+🛠️ Tools & Technologies
+
+Data Analysis
+Data Cleaning
+Data Visualization
+Excel / SQL / Power BI (as applicable)
+
+📊 Key Analysis Areas
+
+Transaction Volume Analysis
+Transaction Amount Analysis
+Payment Trends
+Category-wise Transaction Analysis
+
+Time-based Transaction Analysis
