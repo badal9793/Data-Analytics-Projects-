@@ -1,0 +1,31 @@
+📌 Project Overview
+
+This project focuses on analyzing loan-related data to understand loan default patterns and identify factors associated with loan repayment behaviour.
+The project uses Dataflow as part of the data processing workflow to work with loan data and explore meaningful business insights.
+
+🎯 Project Objectives
+
+Analyze loan-related datasets.
+Understand loan default patterns.
+Explore customer and loan characteristics.
+Identify trends in loan repayment behaviour.
+Process and analyze data using Dataflow.
+Generate insights to support data-driven decision-making.
+
+🛠️ Tools & Technologies
+
+Dataflow
+Data Analysis
+Data Processing
+Data Cleaning
+Data Visualization (if applicable)
+
+📊 Key Analysis Areas
+
+Loan Default Analysis
+Loan Status Analysis
+Customer Data Analysis
+Loan Amount Analysis
+Repayment Behaviour
+
+Default Trends and Patterns
