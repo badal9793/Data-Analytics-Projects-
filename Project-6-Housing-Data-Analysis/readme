@@ -1,0 +1,31 @@
+📌 Project Overview
+
+This project focuses on analyzing housing data using Google BigQuery as the primary data source. The objective is to explore housing-related information, identify trends and patterns, and extract meaningful insights using SQL queries.
+Google BigQuery is used to work with structured housing datasets and perform data analysis efficiently.
+
+🎯 Project Objectives
+
+Analyze housing-related datasets.
+Explore housing prices and property characteristics.
+Identify patterns and trends in housing data.
+Perform data querying and analysis using Google BigQuery.
+Understand relationships between different housing attributes.
+Generate meaningful insights from housing data.
+
+🛠️ Tools & Technologies
+
+Google BigQuery
+SQL
+Google Cloud Platform
+Data Analysis
+Data Exploration
+
+📊 Key Analysis Areas
+
+Housing Price Analysis
+Property Characteristics Analysis
+Location-wise Housing Analysis
+Area and Property Size Analysis
+Housing Trends and Patterns
+
+SQL-based Data Exploration
